@@ -1,0 +1,1 @@
+each service key can be mapped to a specific path in the plugin.json file in the plugin directory
