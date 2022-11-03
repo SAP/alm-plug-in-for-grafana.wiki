@@ -2,8 +2,35 @@
 
 To successfully connect your **ALM Plugin for Grafana** to **SAP Cloud ALM**, you need a service key in the **SAP Cloud ALM API** instance so that the plugin can authenticate against the **SAP Cloud ALM** tenant.
 
-## Connect to SAP Cloud ALM
+## Step by Step
 
 1. Connect to your **SAP Cloud ALM** subaccount and select the `Instances and Subscription` section under the `Services` area, then click on the `Create` button.
 
-2.
+![2022-11-03_14-23-27](https://user-images.githubusercontent.com/71137661/199734677-b52a728c-f9e9-4e4a-825a-79f00f24cea9.png)
+
+
+2. Select the `SAP Cloud ALM API` Service, assign a dedicated space (create one if needed) in the Cloud Foundry environment use a proper name for the  instance, then click on the `Next` button.
+
+![2022-11-03_14-38-07](https://user-images.githubusercontent.com/71137661/199737747-51e5a33c-123d-4b7c-ab02-ce51d3ca05ad.png)
+
+3. Copy the following scope and paste it in the instance parameter
+
+`{ 
+    "xs-security": { 
+        "xsappname": "cloud-alm-api-instance", 
+        "authorities": [ 
+            "$XSMASTERAPPNAME.calm-api.analytics.read", 
+            "$XSMASTERAPPNAME.calm-api.analytics.providers.read", 
+            "$XSMASTERAPPNAME.calm-api.demo-tasks.read", 
+            "$XSMASTERAPPNAME.calm-api.projects.read", 
+            "$XSMASTERAPPNAME.calm-api.projects.write", 
+            "$XSMASTERAPPNAME.calm-api.tasks.read", 
+            "$XSMASTERAPPNAME.calm-api.tasks.write", 
+            "$XSMASTERAPPNAME.calm-api.tests.read", 
+            "$XSMASTERAPPNAME.calm-api.integration-monitoring.read", 
+            "$XSMASTERAPPNAME.calm-api.bsm.read", 
+            "$XSMASTERAPPNAME.calm-api.defects.read", 
+            "$XSMASTERAPPNAME.calm-api.requirements.read" 
+                        ] 
+                    } 
+} `
