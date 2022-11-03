@@ -1,3 +1,3 @@
 * [Home page](Home)
 * Quick start
-  * [Create a Service Key](How-to-create-a-service-key-in-SAP-Cloud-ALM)
+  * [Create a Service Key for the Plugin](How-to-create-a-service-key-in-SAP-Cloud-ALM)
