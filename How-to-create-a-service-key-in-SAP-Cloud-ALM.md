@@ -13,11 +13,11 @@ To successfully connect your **ALM Plugin for Grafana** to **SAP Cloud ALM**, yo
 
 ![2022-11-03_14-38-07](https://user-images.githubusercontent.com/71137661/199737747-51e5a33c-123d-4b7c-ab02-ce51d3ca05ad.png)
 
-3. Copy the following scope and paste it in the instance parameter
+3. Copy the following scope and paste it in the instance parameter (you can chose your own xsappname, in this case we selected **cloud-alm-api-grafana**
 
 `{ 
     "xs-security": { 
-        "xsappname": "cloud-alm-api-instance", 
+        "xsappname": "cloud-alm-api-grafana", 
         "authorities": [ 
             "$XSMASTERAPPNAME.calm-api.analytics.read", 
             "$XSMASTERAPPNAME.calm-api.analytics.providers.read", 
