@@ -4,7 +4,7 @@ To successfully connect your **ALM Plugin for Grafana** to **SAP Cloud ALM**, yo
 The following steps describe the whole process.
 
 Prerequisites:
- * You have access to the subaccount
+ * You have access to the subaccount 
  * A Cloud Foundry space has been created
 
 ## Step by Step
@@ -46,7 +46,7 @@ Prerequisites:
 ![2022-11-03_16-35-19](https://user-images.githubusercontent.com/71137661/199765690-c110d87c-826d-461c-bacf-ab19cb42b7b4.png)
 
 
-3. Once the new instance is generated, create a new service key by selecting the proper line in the `Instances` table and clicking on the `Action` button (the three dots on the top right section of the screen) 
+3. Once the new instance is generated, create a new service key by selecting the proper line in the `Instances` table and clicking on the `Action` button (the three dots on the top right section of the screen)
 
 ![2022-11-03_16-39-26](https://user-images.githubusercontent.com/71137661/199772204-b55eb705-05b5-4b5a-ab2a-e7be7fa50469.png)
 
@@ -57,6 +57,3 @@ Prerequisites:
 ***
 
 You now have created a Service Key that can be used to configure the ALM Plugin, please refer to [Configure a new path in the plugin](Configure-a-Service-Key-in-the-plugin) for further details.
-
-
-
