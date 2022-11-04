@@ -54,4 +54,7 @@ Prerequisites:
 
 ![2022-11-03_17-04-27](https://user-images.githubusercontent.com/71137661/199772786-aa8a818b-739a-4c47-97d1-d8c9aea8ecc9.png)
 
-You now have created a Service Key that can be used to configure the ALM Plugin.
+You now have created a Service Key that can be used to configure the ALM Plugin, please refer to [Configure a new path in the plugin](Configure-a-Service-Key-in-the-plugin) for further details.
+
+
+
