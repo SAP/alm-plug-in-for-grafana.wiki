@@ -2,7 +2,7 @@ Once a service key has been created for the SAP Cloud ALM API Instance as descri
 
 Several keys can be created and configured against different instances of the Data Source plugin in the Grafana instance configuration.
 
-As described [here](sap-alm-dp-api-datasource), the configuration is based on the definition of a `route` in the *plugin.json* file of your plugin directory.
+As described [here](https://github.com/SAP/alm-plug-in-for-grafana/tree/master/sap-alm-dp-api-datasource), the configuration is based on the definition of a `route` in the *plugin.json* file of your plugin directory.
 
 
 ## Step by Step
