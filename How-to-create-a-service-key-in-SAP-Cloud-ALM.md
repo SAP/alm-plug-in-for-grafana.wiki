@@ -1,6 +1,11 @@
-# How to create a service key to be used in the plugin configuration
+# SAP Cloud ALM and Service keys
 
 To successfully connect your **ALM Plugin for Grafana** to **SAP Cloud ALM**, you need a service key in the **SAP Cloud ALM API** instance so that the plugin can authenticate against the **SAP Cloud ALM** tenant.
+The following steps describe the whole process.
+
+Prerequisites:
+ * You have access to the subaccount
+ * A Cloud Foundry space has been created
 
 ## Step by Step
 
