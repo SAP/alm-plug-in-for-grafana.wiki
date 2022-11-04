@@ -1,4 +1,4 @@
-Once a service key has been created for the SAP Cloud ALM API Instance as described [here](How-to-create-a-service-key-in-SAP-Cloud-ALM), it can be used to configure the **ALM Grafana Plugin**.
+Once a service key has been [created for the SAP Cloud ALM API Instance](How-to-create-a-service-key-in-SAP-Cloud-ALM), it can be used to configure the **ALM Grafana Plugin**.
 
 Several keys can be created and configured against different instances of the Data Source plugin in the Grafana instance configuration.
 
