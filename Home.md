@@ -1,7 +1,7 @@
 
-The ALM plugin for Grafana (alm-plug-in-for-grafana) lets you extend your dashboards with metrics and events from both **SAP Cloud ALM** and **SAP Focused Run**.
+With the ALM plugin for Grafana (alm-plug-in-for-grafana) you can build dashboards consuming metrics and events from both **SAP Cloud ALM** and **SAP Focused Run**.
 
-This plugin is based on the [SAP Cloud ALM analytics API](https://api.sap.com/api/CALM_ANALYTICS/overview) and [SAP Advanced Analytics Rest API](https://support.sap.com/en/alm/sap-focused-run/expert-portal/sap-advanced-analytics-rest-api.html) for **SAP Focused Run**
+The plugin is based on the [SAP Cloud ALM analytics](https://api.sap.com/api/CALM_ANALYTICS/overview) and [SAP Advanced Analytics Rest](https://support.sap.com/en/alm/sap-focused-run/expert-portal/sap-advanced-analytics-rest-api.html) APIs.
 
 These APIs enable you to build dashboards and reports aggregating all types of data managed by **SAP Cloud ALM** and **SAP Focused Run**.
 
