@@ -17,7 +17,7 @@ As described [here](https://github.com/SAP/alm-plug-in-for-grafana/tree/master/s
  * clientsecret
  * url
 
-![Credentials information](https://user-images.githubusercontent.com/71137661/199986436-c6ccfb80-d02e-48ec-800c-91146ba3cb0b.png)
+![2022-11-04_14-36-22 copy](https://user-images.githubusercontent.com/71137661/200018046-3c123e1f-37c4-48a2-9e40-996228b2356f.png)
 
 
 2. Edit the plugin.json file in the plugin directory of the Grafana instance (usually *YOUR_PLUGIN_DIR/sap-alm-dp-api-datasource/dist/*) and add the following in the `route` section
