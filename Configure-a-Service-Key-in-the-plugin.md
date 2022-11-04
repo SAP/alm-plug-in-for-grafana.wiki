@@ -10,12 +10,12 @@ As described [here](https://github.com/SAP/alm-plug-in-for-grafana/tree/master/s
 1. Select your newly created service key and retrieve the following information:
 
 
- * endpoints
-  * Api                
- * uaa
-  * clientid
-  * clientsecret
-  * url
+* endpoints
+  - Api                
+* uaa
+  - clientid
+  - clientsecret
+  - url
 
 ![2022-11-04_14-36-22 copy](https://user-images.githubusercontent.com/71137661/200018046-3c123e1f-37c4-48a2-9e40-996228b2356f.png)
 
