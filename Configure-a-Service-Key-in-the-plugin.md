@@ -10,3 +10,4 @@ As described here, the configuration is based on the definition of a ``path`` in
 * tokenAuth url
 * client_id
 * client_secret
+
