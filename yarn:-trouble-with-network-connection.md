@@ -17,3 +17,9 @@ This is fixed by adding the correct proxy to the yarn configuration:
 yarn config set http-proxy <proxy>
 yarn config set https-proxy <proxy>
 ```
+
+If the proxy is not the issue, try cleaning the cache and extending the timeout
+```
+yarn cache clean
+yarn config set network-timeout 600000 -g
+```
