@@ -21,5 +21,5 @@ yarn config set https-proxy <proxy>
 If the proxy is not the issue, try cleaning the cache and extending the timeout
 ```
 yarn cache clean
-yarn config set network-timeout 600000 -g
+yarn install --network-timeout 1000000
 ```
